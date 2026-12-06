@@ -52,7 +52,7 @@ All are routed, and DRC is clean against their schematics. None has been built y
 | Z80 software | Tested in the project's Z80 emulator against the card models |
 
 **Not done yet:**
-- **Hardware:** nothing has been tried on real hardware. GAL JEDEC files are compiled and verified (`hardware/gal/galasm/`). Gerbers and drill files for all four boards are ready: see [hardware/ORDERING.md](hardware/ORDERING.md).
+- **Hardware:** nothing has been tried on real hardware. GAL JEDEC files are compiled and verified (`hardware/gal/galasm/`). Gerbers and drill files for all boards are ready: see [hardware/ORDERING.md](hardware/ORDERING.md). Parts lists for each board are in [hardware/PARTS.md](hardware/PARTS.md).
 - **Checks before ordering:**
   - Tang Nano 20K row spacing and orientation.
   - The IDT7132 and AS6C4008 pinouts.

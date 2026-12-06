@@ -1,6 +1,6 @@
 # Ordering the rev 2 PCBs
 
-Each board has a ready-to-upload package in its `gerbers/` folder.
+Each board has a ready-to-upload package in its `gerbers/` folder. The parts to buy for each board are in [PARTS.md](PARTS.md).
 
 - **Gerbers:** Protel extensions, X2 attributes, solder mask subtracted from the silkscreen.
 - **Drill:** Excellon in mm, with plated (PTH) and non-plated (NPTH) holes in separate files. The PDF drill maps are for reference and are not in the zips.
